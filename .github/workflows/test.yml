@@ -1,0 +1,13 @@
+name: Test https://github.com/Paulchen5/action-workflow-orchestrator-test
+on:
+  push:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: Paulchen5/action-workflow-orchestrator@796647463bc71776d5e503971eff423699f60477
+
+      - name: sleep
+        run: sleep 30s
